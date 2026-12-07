@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工房はちゃ</title>
+<meta name="description" content="生活の隅に置ける小物を制作しています。">
+<meta property="og:title" content="工房はちゃ">
+<meta property="og:description" content="生活の隅に置ける小物を制作しています。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bipolarbeer.github.io/kobo-hacha/">
+<meta property="og:image" content="https://bipolarbeer.github.io/kobo-hacha/assets/ogp.jpg">
+<meta property="og:site_name" content="工房はちゃ">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon-32.png?v=2" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/paw.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/analytics.js"></script>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="logo"><img src="assets/paw.svg" alt=""></div>
+    <h1>工房はちゃ</h1>
+    <p>生活の隅に置ける小物を制作しています。</p>
+  </header>
+
+  <section>
+    <a class="btn main" href="https://nooks.booth.pm/" target="_blank" rel="noopener">
+      <span>BOOTH<small>作品を選ぶ・買う</small></span><span aria-hidden="true">→</span>
+    </a>
+    <p class="guides">
+      <a href="guide/care/">作品の取り扱い</a><span aria-hidden="true">・</span><a href="guide/print/">写真の印刷のしかた</a>
+    </p>
+  </section>
+
+  <section>
+    <h2>Works</h2>
+    <ul class="works">
+      <li><button type="button"><img src="assets/works/work-06.jpg" alt="ましかくミニフォトフレーム" loading="lazy"></button></li>
+      <li><button type="button"><img src="assets/works/work-01.jpg" alt="金色のカラーの花" loading="lazy"></button></li>
+      <li><button type="button"><img src="assets/works/work-02.jpg" alt="ドライフラワーを挿した封筒形の壁飾り" loading="lazy"></button></li>
+      <li><button type="button"><img src="assets/works/work-03.jpg" alt="丸いブローチ2つ" loading="lazy"></button></li>
+      <li><button type="button"><img src="assets/works/work-04.jpg" alt="ストライプと水玉のピアスほか" loading="lazy"></button></li>
+      <li><button type="button"><img src="assets/works/work-05.jpg" alt="六角形のビーズのピアス" loading="lazy"></button></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Articles</h2>
+    <ul class="articles">
+      <li>
+        <a href="articles/2026-12-08/">
+          <time datetime="2026-12-08">2026.12.08</time>
+          <b>体調崩して石粉粘土にハマった半年</b>
+        </a>
+      </li>
+      <li>
+        <a href="articles/2026-12-05/">
+          <time datetime="2026-12-05">2026.12.05</time>
+          <b>粘土あそびにハマって3Dプリンタ買った</b>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>About</h2>
+    <div class="about">
+      <div class="icon"><img src="assets/hacha_icon.jpg" alt="" width="56" height="56"></div>
+      <p><b>はちゃ</b><br>石粉粘土で生活の隅に置ける小物を制作しています。<br>
+      抜き型・テクスチャローラー・エンボス加工用の型押しなど、道具も3Dプリンタで自作しています。</p>
+    </div>
+  </section>
+
+  <footer><img src="assets/paw.svg" alt=""> &copy; 工房はちゃ</footer>
+</div>
+
+<dialog class="viewer" id="viewer">
+  <img alt="">
+  <p></p>
+</dialog>
+
+<script>
+  const viewer = document.getElementById("viewer");
+  document.querySelector(".works").addEventListener("click", e => {
+    const img = e.target.closest("button")?.querySelector("img");
+    if (!img) return;
+    viewer.querySelector("img").src = img.src;
+    viewer.querySelector("img").alt = img.alt;
+    viewer.querySelector("p").textContent = img.alt;
+    viewer.showModal();
+  });
+  viewer.addEventListener("click", () => viewer.close());
+</script>
+</body>
+</html>

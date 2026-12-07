@@ -101,6 +101,15 @@ dialog.viewer p { margin: 8px 0 0; color: #fff; text-align: center; font-size: .
 .site-bar { display: flex; align-items: center; gap: 8px; padding: 14px 0; font-weight: bold; }
 .site-bar a { display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--deep); }
 .site-bar img { width: 24px; }
+
+.paper {
+  margin: 0 -8px; padding: 0 16px 20px; border-radius: 16px;
+  background: #fff; box-shadow: 0 1px 6px rgba(46, 110, 142, .08);
+}
+
+@media (min-width: 700px) {
+  .paper { margin: 0 -40px; padding: 0 40px 28px; }
+}
 .article-head { padding: 24px 0 8px; }
 .article-head time { font-size: .8rem; color: var(--muted); }
 .article-head h1 { margin: 4px 0 12px; font-size: 1.5rem; line-height: 1.5; color: var(--deep); }
@@ -115,6 +124,7 @@ dialog.viewer p { margin: 8px 0 0; color: #fff; text-align: center; font-size: .
   width: 14px; height: 14px; background: url(paw.svg) no-repeat center / contain;
 }
 article h2 { margin: 64px 0 10px; padding-left: 10px; border-left: 4px solid var(--main); }
+article > h2:first-child { margin-top: 24px; }
 article p, article ul { margin: 0 0 12px; }
 article figure { margin: 12px 0 2.8em; }
 article figure img { display: block; width: 100%; height: auto; border-radius: 10px; }
